@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="TenderRadar AI helps tender teams find, qualify, and track public procurement opportunities.">
+    <title>TenderRadar AI</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" href="assets/hero-dashboard.png" as="image">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/motion.css">
+    <link rel="stylesheet" href="css/landing.css">
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/legal.css">
+  </head>
+  <body>
+    <div id="app-root" class="app-root">
+      <section class="boot-screen" aria-label="Loading TenderRadar AI">
+        <div class="boot-wordmark">TenderRadar AI</div>
+        <div class="loading-line" aria-hidden="true"></div>
+      </section>
+    </div>
+    <noscript>TenderRadar AI needs JavaScript enabled to run.</noscript>
+    <script src="data/supabaseConfig.js"></script>
+    <script src="data/stripeConfig.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
